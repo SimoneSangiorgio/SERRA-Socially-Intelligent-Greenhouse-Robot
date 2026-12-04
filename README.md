@@ -9,6 +9,11 @@ Academic project, Sapienza University of Rome.
 
 [Full video demo](https://youtu.be/l7ukYCjp6aw)
 
+<p align="center">
+  <img src="media/serra_navigation.gif" width="800" alt="TIAGo autonomously navigating the greenhouse (2× speed)">
+  <br><em>TIAGo autonomously navigating the greenhouse (2× speed)</em>
+</p>
+
 ## The problem
 
 A robot sharing a workspace with people cannot just execute rigid commands. It has to
